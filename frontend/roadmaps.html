@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmaps - CodeQuest</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="roadmaps.html" class="active">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="roadmaps-page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Learning Roadmaps</h1>
+                <p>Follow structured paths to achieve your career goals in technology.</p>
+            </div>
+
+            <div class="roadmap-selector">
+                <div class="roadmap-tabs">
+                    <button class="tab-btn active" data-roadmap="web-dev">Web Development</button>
+                    <button class="tab-btn" data-roadmap="data-science">Data Science</button>
+                    <button class="tab-btn" data-roadmap="mobile-dev">Mobile Development</button>
+                    <button class="tab-btn" data-roadmap="devops">DevOps</button>
+                </div>
+            </div>
+
+            <div class="roadmap-content">
+                <div class="roadmap" id="web-dev">
+                    <h2>Web Development Roadmap</h2>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 1: Fundamentals</h3>
+                                <ul>
+                                    <li>HTML5 & Semantic Markup</li>
+                                    <li>CSS3 & Responsive Design</li>
+                                    <li>JavaScript Basics</li>
+                                    <li>Git & Version Control</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 2: Frontend Development</h3>
+                                <ul>
+                                    <li>Advanced JavaScript (ES6+)</li>
+                                    <li>DOM Manipulation & Events</li>
+                                    <li>Frontend Framework (React/Vue/Angular)</li>
+                                    <li>CSS Preprocessors & Frameworks</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 3: Backend Development</h3>
+                                <ul>
+                                    <li>Node.js or Python/Django</li>
+                                    <li>RESTful APIs</li>
+                                    <li>Database (SQL/NoSQL)</li>
+                                    <li>Authentication & Security</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 4: Advanced Topics</h3>
+                                <ul>
+                                    <li>Testing & Debugging</li>
+                                    <li>Performance Optimization</li>
+                                    <li>Deployment & CI/CD</li>
+                                    <li>Cloud Services (AWS/Azure)</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap" id="data-science" style="display: none;">
+                    <h2>Data Science Roadmap</h2>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 1: Programming & Math</h3>
+                                <ul>
+                                    <li>Python Programming</li>
+                                    <li>Statistics & Probability</li>
+                                    <li>Linear Algebra</li>
+                                    <li>Calculus Basics</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 2: Data Manipulation</h3>
+                                <ul>
+                                    <li>NumPy & Pandas</li>
+                                    <li>Data Cleaning & Preprocessing</li>
+                                    <li>Data Visualization (Matplotlib, Seaborn)</li>
+                                    <li>SQL for Data Science</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 3: Machine Learning</h3>
+                                <ul>
+                                    <li>Supervised Learning</li>
+                                    <li>Unsupervised Learning</li>
+                                    <li>Model Evaluation & Validation</li>
+                                    <li>Feature Engineering</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 4: Advanced Topics</h3>
+                                <ul>
+                                    <li>Deep Learning & Neural Networks</li>
+                                    <li>Natural Language Processing</li>
+                                    <li>Computer Vision</li>
+                                    <li>Big Data Technologies</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap" id="mobile-dev" style="display: none;">
+                    <h2>Mobile Development Roadmap</h2>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 1: Fundamentals</h3>
+                                <ul>
+                                    <li>Mobile UI/UX Principles</li>
+                                    <li>Programming Basics (Java/Kotlin or Swift)</li>
+                                    <li>Version Control with Git</li>
+                                    <li>Mobile Design Patterns</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 2: Platform-Specific Development</h3>
+                                <ul>
+                                    <li>Android SDK or iOS SDK</li>
+                                    <li>Activity/View Controllers</li>
+                                    <li>Layouts & UI Components</li>
+                                    <li>Navigation & Data Persistence</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 3: Cross-Platform Development</h3>
+                                <ul>
+                                    <li>React Native or Flutter</li>
+                                    <li>State Management</li>
+                                    <li>API Integration</li>
+                                    <li>Platform-Specific Features</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 4: Advanced Topics</h3>
+                                <ul>
+                                    <li>Performance Optimization</li>
+                                    <li>Security & Encryption</li>
+                                    <li>Testing & Debugging</li>
+                                    <li>App Store Deployment</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap" id="devops" style="display: none;">
+                    <h2>DevOps Roadmap</h2>
+                    <div class="roadmap-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 1: Fundamentals</h3>
+                                <ul>
+                                    <li>Linux & Command Line</li>
+                                    <li>Networking Basics</li>
+                                    <li>Scripting (Bash/Python)</li>
+                                    <li>Version Control (Git)</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 2: Containerization & Orchestration</h3>
+                                <ul>
+                                    <li>Docker Fundamentals</li>
+                                    <li>Kubernetes Basics</li>
+                                    <li>Container Security</li>
+                                    <li>Service Mesh</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 3: CI/CD & Automation</h3>
+                                <ul>
+                                    <li>Jenkins/GitLab CI</li>
+                                    <li>Infrastructure as Code (Terraform)</li>
+                                    <li>Configuration Management (Ansible)</li>
+                                    <li>Monitoring & Logging</li>
+                                </ul>
+                                <div class="timeline-duration">3-4 months</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <h3>Phase 4: Cloud & Security</h3>
+                                <ul>
+                                    <li>Cloud Platforms (AWS/Azure/GCP)</li>
+                                    <li>Cloud Security</li>
+                                    <li>Serverless Architecture</li>
+                                    <li>Cost Optimization</li>
+                                </ul>
+                                <div class="timeline-duration">2-3 months</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="roadmaps.html">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> CodeQuest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

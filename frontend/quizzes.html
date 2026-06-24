@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizzes - CodeQuest</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html" class="active">Quizzes</a></li>
+                        <li><a href="roadmaps.html">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="quizzes-page">
+        <div class="container">
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <h1>Test Your Knowledge</h1>
+                    <p>Choose a topic and test your understanding with our interactive quizzes.</p>
+                </div>
+
+                <div class="quiz-selector">
+                    <h2>Select a Quiz Topic</h2>
+                    <div class="quiz-topics">
+                        <button class="topic-btn" data-topic="html">HTML</button>
+                        <button class="topic-btn" data-topic="css">CSS</button>
+                        <button class="topic-btn" data-topic="javascript">JavaScript</button>
+                        <button class="topic-btn" data-topic="react">React</button>
+                        <button class="topic-btn" data-topic="nodejs">Node.js</button>
+                    </div>
+                </div>
+
+                <div class="quiz-content" id="quiz-content">
+                    <div class="quiz-start">
+                        <h2>Select a topic to begin</h2>
+                        <p>Choose from the available topics above to start testing your knowledge.</p>
+                    </div>
+                </div>
+
+                <div class="quiz-results" id="quiz-results" style="display: none;">
+                    <h2>Quiz Complete!</h2>
+                    <div class="score-display">
+                        <span>Your Score:</span>
+                        <span id="final-score">0/0</span>
+                    </div>
+                    <div class="score-percentage" id="score-percentage">0%</div>
+                    <p id="result-message"></p>
+                    <button class="btn btn-primary" id="restart-quiz">Try Again</button>
+                    <button class="btn btn-secondary" id="new-quiz">Choose Another Quiz</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="roadmaps.html">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> CodeQuest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

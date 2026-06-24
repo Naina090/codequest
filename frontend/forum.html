@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum - CodeQuest</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <nav class="nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="roadmaps.html">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html" class="active">Forum</a></li>
+                    </ul>
+                </nav>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="forum-page">
+        <div class="container">
+            <div class="forum-header">
+                <h1>Discussion Forum</h1>
+                <p>Connect with fellow learners, ask questions, and share your knowledge.</p>
+                <button class="btn btn-primary" id="new-post-btn">Create New Post</button>
+            </div>
+
+            <div class="forum-categories">
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">All Posts</button>
+                    <button class="category-tab" data-category="general">General</button>
+                    <button class="category-tab" data-category="help">Help</button>
+                    <button class="category-tab" data-category="resources">Resources</button>
+                    <button class="category-tab" data-category="showcase">Showcase</button>
+                </div>
+            </div>
+
+            <div class="forum-content">
+                <div class="forum-posts" id="forum-posts">
+                    <!-- Posts will be dynamically added here -->
+                </div>
+            </div>
+
+            <div class="new-post-modal" id="new-post-modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Create New Post</h2>
+                        <button class="close-modal" id="close-modal">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <form id="new-post-form">
+                            <div class="form-group">
+                                <label for="post-title">Title</label>
+                                <input type="text" id="post-title" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="post-category">Category</label>
+                                <select id="post-category" required>
+                                    <option value="general">General</option>
+                                    <option value="help">Help</option>
+                                    <option value="resources">Resources</option>
+                                    <option value="showcase">Showcase</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="post-content">Content</label>
+                                <textarea id="post-content" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="post-author">Your Name</label>
+                                <input type="text" id="post-author" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Post</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="post-detail-modal" id="post-detail-modal">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 id="detail-title"></h2>
+                        <button class="close-modal" id="close-detail-modal">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="post-meta">
+                            <span id="detail-author"></span>
+                            <span id="detail-date"></span>
+                            <span id="detail-category"></span>
+                        </div>
+                        <div class="post-content-detail" id="detail-content"></div>
+                        
+                        <div class="replies-section">
+                            <h3>Replies</h3>
+                            <div class="replies-list" id="replies-list">
+                                <!-- Replies will be dynamically added here -->
+                            </div>
+                            
+                            <div class="reply-form">
+                                <h4>Add Reply</h4>
+                                <form id="reply-form">
+                                    <div class="form-group">
+                                        <label for="reply-author">Your Name</label>
+                                        <input type="text" id="reply-author" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="reply-content">Reply</label>
+                                        <textarea id="reply-content" rows="4" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Reply</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i>
+                    <span>CodeQuest</span>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="quizzes.html">Quizzes</a></li>
+                        <li><a href="roadmaps.html">Roadmaps</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="forum.html">Forum</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> CodeQuest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
